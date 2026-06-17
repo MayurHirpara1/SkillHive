@@ -96,6 +96,6 @@
 ---
 
 <div align="center">
-  <p>Built with ❤️ by <strong>Mayank Savaliya</strong></p>
+  <p>Built with ❤️ by <strong>Mayur Hirpara</strong></p>
   <p>© 2025 SkillHive. All rights reserved.</p>
 </div>
