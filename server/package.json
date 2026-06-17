@@ -1,0 +1,30 @@
+{
+  "name": "SkillHive",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js",
+    "dev:stripe": "concurrently \"npm run dev\" \"stripe listen --forward-to http://localhost:8080/purchase/webhook\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cloudinary": "^2.5.1",
+    "concurrently": "^9.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "firebase-admin": "^13.4.0",
+    "mongodb": "^6.17.0",
+    "mongoose": "^8.8.0",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^6.9.8",
+    "socket.io": "^4.7.4",
+    "streamifier": "^0.1.1",
+    "stripe": "^17.3.1"
+  }
+}
